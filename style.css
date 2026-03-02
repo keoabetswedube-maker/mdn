@@ -1,0 +1,302 @@
+@media(max-width:768px){
+
+header{
+  flex-direction:column;
+  gap:15px;
+}
+
+nav{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+}
+
+nav a{
+  margin:10px 15px;
+}
+
+.hero-text{
+  padding:50px 30px;
+}
+
+.hero-text h1{
+  font-size:1.8rem;
+  letter-spacing:2px;
+}
+
+.hero-text h3{
+  font-size:1rem;
+}
+
+.container{
+  padding:100px 6%;
+}
+
+}
+:root{
+
+  --stone:#e9e6e1;
+  --cream:#f5f3ef;
+  --gold:#9c7c38;
+  --dark:#2b2b2b;
+  --text:#555;
+}
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:'Inter', sans-serif;
+  background:var(--stone);
+  color:var(--dark);
+}
+/* HEADER */
+
+header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:30px 8%;
+  background:var(--stone);
+}
+
+.logo{
+  font-family:'Playfair Display', serif;
+  letter-spacing:2px;
+  font-size:18px;
+}
+
+nav a{
+  margin-left:30px;
+  text-decoration:none;
+  color:var(--dark);
+  font-size:14px;
+  letter-spacing:1px;
+}
+
+/* HERO SPLIT */
+
+.hero{
+    box-shadow:0 25px 50px rgba(0,0,0,0.08);
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  background:var(--cream);
+  margin: 60pxpx 8%;
+  min-height:75vh;
+  border: 1px solid var(--gold);
+}
+
+.hero-image img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+
+.hero-text{
+  padding:100px;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+}
+
+.hero-text h1{
+  font-family:'Playfair Display', serif;
+  font-size:2.8rem;
+  color:var(--gold);
+  line-height:1.2;
+}
+
+.hero-text h3{
+  margin-top:25px;
+  font-weight:400;
+  color:var(--dark);
+}
+
+.hero-text p{
+  margin-top:20px;
+  color:var(--text);
+  line-height:1.8;
+}
+@media(max-width:900px){
+
+.hero{
+  grid-template-columns:1fr;
+}
+
+.hero-text{
+  padding:50px;
+}
+
+.hero-text h1{
+  font-size:2rem;
+}
+
+}
+.container{
+  max-width:1000px;
+  margin:auto;
+  padding:140px 8%;
+  text-align:center;
+}
+
+/* ABOUT */
+.about{
+  background:var(--stone);
+}
+
+.about h2,
+.practice h2,
+.contact h2{
+  font-family:'Playfair Display', serif;
+  color:var(--gold);
+  margin-bottom:40px;
+  font-size:2rem;
+}
+
+/* PRACTICE */
+.practice{
+  background:var(--cream);
+}
+
+.practice-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:30px;
+  margin-top:40px;
+}
+
+.practice-grid div{
+  padding:30px;
+  border:1px solid #ddd;
+  background:white;
+  transition:0.3s;
+}
+
+.practice-grid div:hover{
+  border-color:var(--gold);
+}
+
+/* CONTACT */
+.contact{
+  background:var(--stone);
+}
+
+.contact p{
+  margin-bottom:25px;
+  line-height:1.8;
+}
+
+/* FOOTER */
+footer{
+  background:var(--cream);
+  text-align:center;
+  padding:40px;
+  font-size:14px;
+  color:#777;
+}
+.consult-btn{
+  margin-top:40px;
+  display:inline-block;
+  padding:14px 38px;
+  border:1px solid var(--gold);
+  color:var(--gold);
+  text-decoration:none;
+  letter-spacing:2px;
+  font-size:13px;
+  transition:0.3s;
+}
+
+.consult-btn:hover{
+  background:var(--gold);
+  color:white;
+}
+.fade-in{
+  opacity:0;
+  transform:translateY(30px);
+  transition:1s ease;
+}
+
+.fade-in.visible{
+  opacity:1;
+  transform:translateY(0);
+}
+header{
+  position:sticky;
+  top:0;
+  z-index:1000;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:30px 8%;
+  background:var(--stone);
+  backdrop-filter:blur(6px);
+}
+section{
+  position:relative;
+}
+
+section::after{
+  content:"";
+  width:60px;
+  height:1px;
+  background:var(--gold);
+  position:absolute;
+  bottom:0;
+  left:50%;
+  transform:translateX(-50%);
+}
+.booking-form{
+  max-width:600px;
+  margin:40px auto;
+  display:flex;
+  flex-direction:column;
+  gap:20px;
+}
+
+.booking-form input,
+.booking-form textarea{
+  padding:14px;
+  border:1px solid #ddd;
+  font-family:'Inter', sans-serif;
+  font-size:14px;
+  background:white;
+}
+
+.booking-form input:focus,
+.booking-form textarea:focus{
+  outline:none;
+  border-color:var(--gold);
+}
+
+.booking-form button{
+  padding:14px;
+  border:1px solid var(--gold);
+  background:var(--gold);
+  color:white;
+  letter-spacing:2px;
+  font-size:13px;
+  cursor:pointer;
+  transition:0.3s ease;
+}
+.booking-form button:active{
+  transform: scale(0.97)
+}
+.booking-form button:hover{
+  background:#8f6f2f;
+}
+h1, h2{
+  letter-spacing:2px;
+}
+
+.hero-text h1{
+  letter-spacing:3px;
+}p{
+  font-weight:300;
+  font-size:15px;
+}
+.map{
+  margin-top:60px;
+  border:1px solid #ddd;
+}
